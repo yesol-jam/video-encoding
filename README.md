@@ -2,6 +2,8 @@
 
 DRM이 적용된 DASH 스트리밍 영상을 자동으로 생성하는 Go 기반 인코딩 마이크로서비스입니다.
 
+![Video Encoding Worker](image/6.png)
+
 > **개발 기간**: 2024.07 – 2024.09  
 > **역할**: 백엔드 단독 설계 및 구현  
 > **기술 스택**: Go, Fiber, AWS SDK v2, Cloudflare R2, Docker
